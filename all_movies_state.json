@@ -16,7 +16,8 @@
     "BMS|ET00452351": "ET00452351",
     "BMS|ET00526574": "ET00526574",
     "BMS|ET00439706": "ET00439706",
-    "BMS|ET00526528": "ET00526528"
+    "BMS|ET00526528": "ET00526528",
+    "BMS|ET00451914": "ET00451914"
   },
   "shows": {
     "BMS|ET00472260|amb cinemas: gachibowli|10:10 am|20261210": true,
@@ -608,7 +609,8 @@
     "BMS|ET00526528|pvr: musarambagh, hyderabad|04:30 pm|20261211": true,
     "BMS|ET00526528|pvr: musarambagh, hyderabad|11:00 pm|20261211": true,
     "BMS|ET00526528|inox: maheshwari parmeshwari mall, kachiguda|12:45 pm|20261211": true,
-    "BMS|ET00526528|inox: maheshwari parmeshwari mall, kachiguda|10:50 pm|20261211": true
+    "BMS|ET00526528|inox: maheshwari parmeshwari mall, kachiguda|10:50 pm|20261211": true,
+    "BMS|ET00451914|amb cinemas: gachibowli|04:05 pm|20261210": true
   },
   "baselined": {
     "BMS": true,
