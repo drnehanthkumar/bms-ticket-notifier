@@ -16,7 +16,7 @@ CHAT_ID = os.environ.get("TG_CHAT_ID", "7687475840")
 RUN_ONCE_MODE = os.environ.get("GITHUB_ACTIONS") == "true"
 
 # Sends 1 sample alert on startup so you can immediately verify Movie Name + Theater + Seats
-SEND_SAMPLE_ALERT_ON_START = false
+SEND_SAMPLE_ALERT_ON_START = False
 
 # ==========================================
 # 2. YOUR 14 HYDERABAD THEATERS
