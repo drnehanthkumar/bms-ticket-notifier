@@ -615,5 +615,27 @@
   "baselined": {
     "BMS": true,
     "DISTRICT": false
-  }
+  },
+  "bms_titles": {
+    "ET00439706": "Attention Required!",
+    "ET00526528": "Idupu Kayitham",
+    "ET00005371": "Attention Required!",
+    "ET00491771": "Attention Required!",
+    "ET00502500": "Eetha",
+    "ET00122526": "Watch Dune Movie Online",
+    "ET00519986": "Attention Required!",
+    "ET00331567": "Watch Dune: Part Two Movie Online",
+    "ET00451914": "Attention Required!",
+    "ET00526516": "Attention Required!",
+    "ET00526306": "Avengers: Doomsday",
+    "ET00472260": "Attention Required!",
+    "ET00521603": "Attention Required!",
+    "ET00482388": "AOT - Aakasamlo Oka Tara",
+    "ET00452351": "Attention Required!",
+    "ET00526574": "Attention Required!",
+    "ET00509730": "Mr Bhaarath",
+    "ET00493076": "Attention Required!"
+  },
+  "bms_shows": {},
+  "district_shows": {}
 }
