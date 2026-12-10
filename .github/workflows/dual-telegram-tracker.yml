@@ -25,7 +25,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install requests
-        run: pip install requests
+        run: pip install requests curl_cffi
 
       - name: Run BMS and District scanner
         env:
